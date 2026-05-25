@@ -46,6 +46,7 @@ header .links {
 
 nav a{
   transition: all 0.2s ease-in-out;
+  color: white;
 }
 
 nav a:hover{
